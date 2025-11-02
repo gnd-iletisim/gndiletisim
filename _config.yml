@@ -1,0 +1,17 @@
+
+title: "İşletmem"
+description: "Ücretsiz, hızlı ve SEO-dostu web sitesi"
+baseurl: ""
+url: "" # Özel alan adınızı ekleyin: https://alanadiniz.com
+theme: minima
+lang: tr
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+minima:
+  social_links:
+    - platform: instagram
+      user_url: https://instagram.com/kullanici
+    - platform: whatsapp
+      user_url: https://wa.me/900000000000
+google_analytics: # UA-XXXX veya G-XXXX (opsiyonel)
